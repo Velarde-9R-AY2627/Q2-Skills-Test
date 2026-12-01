@@ -1,0 +1,8 @@
+.hero-image {
+    background-image: url(https://assets.bluprint-onemega.com/wp-content/uploads/2023/01/BP-2023-Website-Featured-Photo-OB-Montessori-scaled.jpg);
+    background-position: center;
+}
+
+.text-shadow {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
